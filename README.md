@@ -44,10 +44,11 @@ Large-scale data migrations often fail due to inconsistent planning, unclear own
 
 ## Installation
 
-### Requirements
+### Prerequisites
 
-- Python 3.10+
-- pip
+- Python 3.10+ and `pip`.
+- For development checks: install the test, lint, and type-check tools with `python -m pip install -e ".[dev]"`.
+- For the `main.py` Postgres example only: a reachable PostgreSQL database, a `DATABASE_URL` connection string, and either the `psycopg` or `psycopg2` driver (e.g. `python -m pip install "psycopg[binary]"`). The CLI quickstart uses static metadata and does not require a live database.
 
 ### Install
 
